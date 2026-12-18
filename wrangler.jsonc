@@ -1,0 +1,22 @@
+// Privacy + support pages of the iPhone app "Bible – Notes & Parallels", on Cloudflare Workers
+// static assets (no Worker code). Files in ./public, served as-is: no build step.
+// Deploys: Cloudflare Workers Builds connected to this repo: pull request -> preview URL,
+// merge to main -> production, rollback under Deployments. No secrets. Free plan.
+{
+  "$schema": "https://unpkg.com/wrangler@latest/config-schema.json",
+  "name": "bible-notes-site",
+  "compatibility_date": "2026-12-01",
+
+  // No custom domain yet. Once a domain's DNS is on Cloudflare, uncomment and adjust:
+  // "routes": [{ "pattern": "bible.example", "custom_domain": true }],
+  "workers_dev": true,
+
+  "assets": {
+    "directory": "./public",
+    // Same paths as before (/index.html, /support.html, /style.css), no .html redirects.
+    // "/" -> index.html comes from public/_redirects.
+    "html_handling": "none"
+  },
+
+  "observability": { "enabled": true }
+}
