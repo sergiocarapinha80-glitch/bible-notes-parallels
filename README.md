@@ -1,6 +1,6 @@
 # Bible – Notes & Parallels: website
 
-Privacy policy (`/`) and support page (`/support`) for the iPhone app. Plain HTML in `public/`, no build,
+Privacy policy (`/`, also `/index.html`) and support page (`/support.html`) for the iPhone app. Plain HTML in `public/`, no build,
 no cookies, no trackers, system fonts only (nothing loaded from outside).
 
 ## Hosting: Cloudflare Workers static assets

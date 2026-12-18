@@ -13,8 +13,9 @@
 
   "assets": {
     "directory": "./public",
-    // "/" serves index.html, "/support" serves support.html; "/support.html" redirects to "/support".
-    "html_handling": "auto-trailing-slash"
+    // Same paths as before (/index.html, /support.html, /style.css), no .html redirects.
+    // "/" -> index.html comes from public/_redirects.
+    "html_handling": "none"
   },
 
   "observability": { "enabled": true }
