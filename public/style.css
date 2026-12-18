@@ -3,4 +3,4 @@ main{max-width:680px;margin:0 auto;padding:32px 20px 60px}
 h1{font-size:1.6em;line-height:1.25;margin:0 0 4px}h2{font-size:1.1em;margin:28px 0 6px;color:#7a3b1e}
 .muted{color:#777;font-size:.9em}a{color:#7a3b1e}
 @media(prefers-color-scheme:dark){body{background:#1b1a18;color:#e8e4dc}h2,a{color:#e0a37a}.muted{color:#999}}
-footer{max-width:680px;margin:0 auto;padding:0 20px 40px;text-align:right}.brut{color:#777;font-size:.85em;text-decoration:none}
+footer{max-width:680px;margin:0 auto;padding:0 20px 40px;text-align:right}.brut{color:#777;font-size:.85em;text-decoration:none;display:inline-flex;align-items:center}.brut:hover span{text-decoration:underline}
